@@ -1,14 +1,14 @@
 page_type,all_4,chatgpt,claude,gemini,perplexity
-Company pages,38%,54%,34%,43%,31%
+Company pages,38%,53%,34%,43%,31%
 Lists and comparisons,28%,14%,37%,24%,32%
-Articles and guides,23%,14%,22%,20%,29%
-Directories and stores,3.4%,3.9%,3.2%,2.6%,3.9%
-Government and research,2.8%,7.3%,2.0%,1.7%,2.0%
-Docs and help pages,1.5%,5.1%,0.2%,1.1%,1.0%
-Forums and social,1.2%,0.8%,1.0%,1.4%,1.3%
+Articles and guides,23%,15%,22%,20%,28%
+Directories and stores,3.3%,3.7%,3.0%,2.4%,3.9%
+Government and research,2.7%,7.3%,2.0%,1.6%,2.0%
+Docs and help pages,1.5%,5.2%,0.2%,1.1%,1.0%
+Forums and social,1.2%,0.8%,1.0%,1.5%,1.3%
 Reddit,1.0%,0.3%,0%,3.4%,0.3%
-Videos,0.8%,0.9%,0%,2.8%,<0.1%
-Sources counted,26305,4170,5669,6130,10336
-Answers,4132,1033,1033,1033,1033
-Sources per answer,6.4,4.0,5.5,5.9,10.0
-Answers citing nothing,15%,12%,18%,29%,0%
+Videos,0.8%,1.0%,<0.1%,2.9%,<0.1%
+Sources counted,29931,4775,6404,7016,11736
+Answers,4692,1173,1173,1173,1173
+Sources per answer,6.4,4.1,5.5,6.0,10.0
+Answers citing nothing,14%,11%,17%,28%,0%
